@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294043663738",
+    "project_id": "fluttter-shopppe",
+    "storage_bucket": "fluttter-shopppe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294043663738:android:7c14166be24d083e866ac3",
+        "android_client_info": {
+          "package_name": "com.example.flutter_shopppe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGdT-HWtKuuvwV7IPS77w_r_CK-ihXVFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
